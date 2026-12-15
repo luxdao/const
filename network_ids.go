@@ -35,7 +35,7 @@ const (
 	// Chain IDs (C-Chain EVM) — for wallets/dApps
 	MainnetChainID uint32 = 96369
 	TestnetChainID uint32 = 96368
-	DevnetChainID  uint32 = 96370
+	DevnetChainID  uint32 = 96367
 	LocalChainID   uint32 = 31337 // EVM chain ID for localnet (Anvil convention)
 
 	// Q-Chain shares the primary network ID (1/2/3/1337).

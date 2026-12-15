@@ -132,3 +132,16 @@ func TestNetworkID(t *testing.T) {
 		})
 	}
 }
+
+func TestCanonicalChainIDs(t *testing.T) {
+	require := require.New(t)
+	require.Equal(uint32(96369), MainnetChainID)
+	require.Equal(uint32(96368), TestnetChainID)
+	require.Equal(uint32(96367), DevnetChainID)
+	require.Equal(uint32(31337), LocalChainID)
+
+	require.Equal(DevnetName, NetworkName(DevnetChainID))
+	require.Equal(DevnetHRP, GetHRP(DevnetChainID))
+	require.False(IsCustom(DevnetChainID))
+	require.Equal(DevnetChainID, GetNetworkPorts("devnet").NetworkID)
+}

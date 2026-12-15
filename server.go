@@ -15,7 +15,7 @@ const (
 	// gRPC server ports (lux-server) - aligned with chain ID pattern
 	GRPCPortTestnet = 8368 // testnet gRPC server (chain ID 96368)
 	GRPCPortMainnet = 8369 // mainnet gRPC server (chain ID 96369)
-	GRPCPortDevnet  = 8370 // devnet gRPC server (chain ID 96370)
+	GRPCPortDevnet  = 8370 // devnet gRPC server (chain ID 96367)
 	GRPCPortCustom  = 8371 // custom network gRPC server (chainID 1337)
 	GRPCPortDev     = 8546 // dev mode gRPC server (Anvil-compatible, HTTP on 8545)
 
@@ -135,7 +135,7 @@ func GetNetworkPorts(networkType string) NetworkPorts {
 			GRPC:      GRPCPortDevnet,
 			Gateway:   GRPCGatewayPortDevnet,
 			NodeBase:  NodePortDevnet,
-			NetworkID: 96370, // devnet network ID
+			NetworkID: DevnetChainID,
 		}
 	case "dev":
 		return NetworkPorts{
