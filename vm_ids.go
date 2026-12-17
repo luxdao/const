@@ -6,8 +6,8 @@ package constants
 import (
 	"encoding/binary"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/ids"
+	"lux.network/crypto/hash"
+	"lux.network/ids"
 )
 
 const (

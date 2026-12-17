@@ -156,7 +156,7 @@ const (
 	EVMInstallDir     = "evm"
 	WarpDir           = "warp"
 	WarpBranch        = "main"
-	WarpURL           = "https://github.com/luxfi/warp.git"
+	WarpURL           = "https://git.hanzo.ai/luxfi/warp.git"
 	VMDir             = "vms"
 
 	// CLI-specific directories (not in shared constants)

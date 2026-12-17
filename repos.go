@@ -48,10 +48,10 @@ const (
 
 // Git URLs
 const (
-	NodeGitURL      = "https://github.com/luxfi/node"
-	EVMGitURL       = "https://github.com/luxfi/evm"
-	NetrunnerGitURL = "https://github.com/luxfi/netrunner"
-	CLIGitURL       = "https://github.com/luxfi/cli"
+	NodeGitURL      = "https://git.hanzo.ai/luxfi/node"
+	EVMGitURL       = "https://git.hanzo.ai/luxfi/evm"
+	NetrunnerGitURL = "https://git.hanzo.ai/luxfi/netrunner"
+	CLIGitURL       = "https://git.hanzo.ai/luxfi/cli"
 )
 
 // Environment variables for binary paths

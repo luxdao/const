@@ -1,19 +1,16 @@
-module github.com/luxfi/constants
+module lux.network/const
 
 go 1.27.1
 
 require (
-	github.com/luxfi/crypto v1.20.2
-	github.com/luxfi/ids v1.3.2
-	github.com/luxfi/math v1.5.1
 	github.com/stretchr/testify v1.11.1
+	lux.network/crypto v1.20.18
+	lux.network/ids v1.3.6
+	lux.network/math v1.5.6
 )
 
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/sampler v1.1.0 // indirect
 	github.com/mr-tron/base58 v1.3.0 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	go.uber.org/mock v0.6.0 // indirect
@@ -22,4 +19,6 @@ require (
 	golang.org/x/sys v0.45.0 // indirect
 	gonum.org/v1/gonum v0.17.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/sampler v1.2.1 // indirect
 )
